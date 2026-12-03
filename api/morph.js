@@ -436,7 +436,7 @@ const ART_NEG_F2M = 'blurry, low quality, compression artifacts, noise';
 const ARTIST_PLAN = {
   warhol: { model: 'instantid', prompt: 'a silkscreen pop art portrait of a person in the style of Andy Warhol, flat bold neon colors, high contrast, off-register color blocks, 1960s graphic art' },
   rembrandt: { model: 'instantid', prompt: 'a Baroque portrait of a person in the style of Rembrandt, warm chiaroscuro lighting, deep brown shadows, glowing highlights on the face, rich oil texture' },
-  invader: { model: 'f2m', style: '3D', negative: ART_NEG_F2M, prompt: 'the whole portrait of a person in the French street artist Invader style, built from square pixel mosaic tiles in a limited bold palette, like tiled street art.' },
+  hirschfeld: { prompt: 'a theatrical portrait caricature of a person in the style of Al Hirschfeld, elegant flowing black ink lines, exaggerated distinctive facial features, expressive elongated shapes, playful yet sophisticated likeness, minimal bold linework, fluid sweeping contours, intricate hair details, dramatic facial expression, clean white background, iconic Broadway caricature illustration.', negative: 'photograph, photorealistic, realistic skin texture, 3D CGI, painting, oil paint, watercolor, colored illustration, heavy shading, overly detailed background, blurry, low quality, pixelated, compression artifacts, noise, extra fingers, distorted anatomy, watermark, text' },
   dali: { model: 'instantid', strength: 1.0, prompt: 'a surrealist oil painting of a person in the style of Salvador Dalí, dreamlike melting forms, vast empty desert landscape, hyper-detailed rendering' },
   kahlo: { model: 'instantid', prompt: 'a self-portrait of a person in the style of Frida Kahlo, frontal gaze, bold saturated colors, lush leaves and flowers, introspective mood' },
   gaudi: { model: 'instantid', prompt: 'a mosaic portrait of a person in the style of Antoni Gaudí, trencadís broken-tile mosaic, organic flowing curves, vivid ceramic colors, Sagrada Família-inspired ornament' },
@@ -466,7 +466,7 @@ const PULID_URL = 'https://api.replicate.com/v1/models/bytedance/pulid/predictio
 const PULID_ARTISTS = new Set([
   'rembrandt', 'gaudi', 'picasso', 'lempicka', 'munch', 'klimt', 'davinci',
   'renoir', 'boldini', 'vermeer', 'sargent', 'modigliani', 'raphael', 'degas',
-  'kahlo',
+  'kahlo', 'hirschfeld',
 ]);
 
 // ---- I Could Be...: one PuLID prompt per character (owner's list) ----
